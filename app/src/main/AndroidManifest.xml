@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.mycinema">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.Mycinema"
+        >
+
+        <!-- Login Activity (DOIT être la première) -->
+        <activity
+            android:name=".activity.LoginActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Register Activity -->
+        <activity
+            android:name=".activity.RegisterActivity"
+            android:exported="false" />
+
+        <!-- User Activities -->
+        <activity
+            android:name=".activity.UserMainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".activity.AdminMainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.FilmsByCategoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.ReservationActivity"
+            android:exported="false" />
+        <activity android:name=".activity.MyReservationsActivity"
+            android:parentActivityName=".activity.UserMainActivity" />
+
+
+        <!-- Admin Activities -->
+        <activity
+            android:name=".activity.ManageFilmsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.ManageSallesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.ManageSeancesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activity.ViewReservationsActivity"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

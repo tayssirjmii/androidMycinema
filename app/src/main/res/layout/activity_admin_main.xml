@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/topAppBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?attr/colorPrimary"
+        app:title="Espace Admin"
+        app:titleTextColor="@android:color/white" />
+
+    <!-- Contenu -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Administration MyCinema"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="40dp" />
+
+        <Button
+            android:id="@+id/btnManageFilms"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gérer les films"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#2196F3" />
+
+        <Button
+            android:id="@+id/btnManageSalles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gérer les salles"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#4CAF50" />
+
+        <Button
+            android:id="@+id/btnManageSeances"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Gérer les séances"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#FF9800" />
+
+        <Button
+            android:id="@+id/btnViewReservations"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Voir les réservations"
+            android:backgroundTint="#9C27B0" />
+
+    </LinearLayout>
+
+</LinearLayout>
